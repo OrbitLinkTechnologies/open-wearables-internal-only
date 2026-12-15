@@ -38,6 +38,14 @@
       "destination": "/developer-portal/settings/team#changing-your-password"
     },
     {
+      "source": "/scores/sleep-score",
+      "destination": "/scores/health-scores"
+    },
+    {
+      "source": "/scores/resilience-score",
+      "destination": "/scores/health-scores"
+    },
+    {
       "source": "/dev-guides/backend-e2e-integration",
       "destination": "/dev-guides/integration-guide"
     },
@@ -78,19 +86,17 @@
             ]
           },
           {
-            "group": "Health Scores",
-            "pages": [
-              "scores/health-scores",
-              "scores/sleep-score",
-              "scores/resilience-score"
-            ]
-          },
-          {
             "group": "Providers",
             "pages": [
               "providers/supported",
               "providers/coverage",
               "providers/historical-data"
+            ]
+          },
+          {
+            "group": "Health Scores",
+            "pages": [
+              "scores/health-scores"
             ]
           },
           {
@@ -295,7 +301,9 @@
               "GET /api/v1/users/{user_id}/events/menstrual-cycles",
               "DELETE /api/v1/users/{user_id}/events/menstrual-cycles/{cycle_id}",
               "GET /api/v1/users/{user_id}/events/meals",
-              "DELETE /api/v1/users/{user_id}/events/meals/{meal_id}"
+              "DELETE /api/v1/users/{user_id}/events/meals/{meal_id}",
+              "GET /api/v1/users/{user_id}/events/reproductive-health",
+              "DELETE /api/v1/users/{user_id}/events/reproductive-health/{entry_id}"
             ]
           },
           {
